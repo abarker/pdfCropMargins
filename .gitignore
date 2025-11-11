@@ -36,9 +36,11 @@ pip-log.txt
 pip-delete-this-directory.txt
 
 # Distribution directory from setup.py sdist.
-/dist
-!*/dist # Needed for older versions of git (don't ignore dist deeper than root level).
+
 
 # Mypy type-checker cache.
 .mypy_cache
 
+.vscode/settings.json
+build/
+build/
